@@ -26,13 +26,14 @@ Alongside my academic studies, I develop independent projects, combining technic
 
 ## Currently Learning
 
-- HTML
-- JavaScript
+- Java
 - C
+- Python
+- TSX and Tailwind
 
 ## Collaboration
 
-I am interested in collaborating on software development and research-oriented projects, particularly those involving emerging technologies and Artificial Intelligence.
+I am interested in collaborating on software development and research-oriented projects, particularly those involving emerging technologies and Artificial Intelligence. I am also interested in the business and economic aspects of the technology sector, including innovation, entrepreneurship, business strategy and the intersection between technology and economics.
 
 ## Contact
 
